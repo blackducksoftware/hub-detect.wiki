@@ -2,7 +2,8 @@ To use jar:
 java -jar <name of jar>
 
 Requirements:
-PackMan must know how to connect to the Hub, there are two possible ways to provide that information
+Java.
+Black Duck Hub. PackMan must know how to connect to the Hub, there are two possible ways to provide that information.
 
 Specifying a configuration file:  
 java -jar <name of jar> --spring.config.location=location of file
