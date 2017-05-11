@@ -2,4 +2,10 @@ To use jar:
 java -jar <name of jar>
 
 Requirements:
+PackMan must know how to connect to the Hub, there are two possible ways to provide that information
 
+Specifying a configuration file:  --spring.config.location=<location of file>
+
+OR 
+
+Providing an environment variables:  SPRING_APPLICATION_JSON='{"packman.hub.url":"your hub url","packman.hub.username":"your username","packman.hub.password":"your password"}'
