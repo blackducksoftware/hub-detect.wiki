@@ -9,5 +9,5 @@ java -jar <name of jar> --spring.config.location=location of file
 
 OR 
 
-Providing an environment variables:  
+Providing an environment variable:  
 SPRING_APPLICATION_JSON='{"packman.hub.url":"your hub url","packman.hub.username":"your username","packman.hub.password":"your password"}'
