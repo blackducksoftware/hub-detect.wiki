@@ -5,7 +5,7 @@ Requirements:
 PackMan must know how to connect to the Hub, there are two possible ways to provide that information
 
 Specifying a configuration file:  
-java -jar <name of jar> --spring.config.location=<location of file>
+java -jar <name of jar> --spring.config.location=location of file
 
 OR 
 
