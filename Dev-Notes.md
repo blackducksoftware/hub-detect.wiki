@@ -1,5 +1,5 @@
 To use jar:  
-java -jar <name of jar>
+java -jar 'name of jar'
 
 Requirements:
 Java.
