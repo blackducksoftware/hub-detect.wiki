@@ -1,5 +1,5 @@
 To use jar:  
-Run: bash <(curl -s https://blackducksoftware.github.io/hub-packman/hub-packman.sh)
+Run: **bash <(curl -s https://blackducksoftware.github.io/hub-packman/hub-packman.sh)**
 
 
 Requirements:
