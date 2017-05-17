@@ -1,5 +1,6 @@
 To use jar:  
-java -jar 'name of jar'
+Run: bash <(curl -s https://blackducksoftware.github.io/hub-packman/hub-packman.sh)
+
 
 Requirements:
 Java.
