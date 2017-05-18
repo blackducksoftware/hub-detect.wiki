@@ -14,6 +14,7 @@ Note: On Jenkins, if using shell script add: #!/bin/bash
 ### Providing Hub Credentials:  
 
 Config file:
+
 `bash <(curl -s https://blackducksoftware.github.io/hub-packman/hub-packman.sh) --spring.config.location=[location of file]`
 
 OR 
