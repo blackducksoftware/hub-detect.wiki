@@ -1,4 +1,4 @@
-## Running Packman
+## Using Pack-Man
 
 ### Run: 
 
