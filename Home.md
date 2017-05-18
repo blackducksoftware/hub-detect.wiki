@@ -1,18 +1,19 @@
 ## Running Packman
 
-Run: 
+### Run: 
 
 `bash <(curl -s https://blackducksoftware.github.io/hub-packman/hub-packman.sh)`
 
 Note: On Jenkins, if using shell script add: #!/bin/bash
 
+**Requirements:**
+- Java.
+- Black Duck Hub. PackMan must know how to connect to the Hub, there are two possible ways to provide that information.
+- Build.  Source of project must be buildable.
 
-Requirements:
-Java.
-Black Duck Hub. PackMan must know how to connect to the Hub, there are two possible ways to provide that information.
+### Providing Hub Credentials:  
 
-Specifying a configuration file:  
-
+Config file:
 `bash <(curl -s https://blackducksoftware.github.io/hub-packman/hub-packman.sh) --spring.config.location=[location of file]`
 
 OR 
