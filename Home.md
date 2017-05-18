@@ -13,8 +13,7 @@ Black Duck Hub. PackMan must know how to connect to the Hub, there are two possi
 
 Specifying a configuration file:  
 
-
-`bash <(curl -s https://blackducksoftware.github.io/hub-packman/hub-packman.sh) --spring.config.location=[location of file]'
+`bash <(curl -s https://blackducksoftware.github.io/hub-packman/hub-packman.sh) --spring.config.location=[location of file]`
 
 OR 
 
