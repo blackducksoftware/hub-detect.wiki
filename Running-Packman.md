@@ -1,6 +1,6 @@
 To use jar:  
 Run: 
-`bash <(curl -s https://blackducksoftware.github.io/hub-packman/hub-packman.sh)
+`bash <(curl -s https://blackducksoftware.github.io/hub-packman/hub-packman.sh)`
 Note: On Jenkins, if using shell script add: #!/bin/bash
 
 
