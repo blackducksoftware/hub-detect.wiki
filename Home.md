@@ -22,5 +22,12 @@ OR
 Providing an environment variable:  
 `SPRING_APPLICATION_JSON={"packman.hub.url":"your hub url","packman.hub.username":"your username","packman.hub.password":"your password"}`
 
+## Supported Package Managers
+* Maven
+* Gradle
+* PIP
+* Cocoapods
+* Rubygems
+
 For extra details about Spring's configuration:
 https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html
