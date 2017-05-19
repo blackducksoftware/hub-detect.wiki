@@ -5,6 +5,7 @@
 `bash <(curl -s https://blackducksoftware.github.io/hub-packman/hub-packman.sh)`
 
 Note: On Jenkins, if using shell script add: #!/bin/bash
+Note: To use snapshot, set environment: PACKMAN_USE_SNAPSHOT=1
 
 **Requirements:**
 - Java.
