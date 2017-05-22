@@ -21,8 +21,11 @@ Config file:
 
 OR 
 
-Providing an environment variable:  
+Providing an environment variable on Windows/Jenkins:  
 `SPRING_APPLICATION_JSON={"packman.hub.url":"your hub url","packman.hub.username":"your username","packman.hub.password":"your password"}`
+
+Providing an environment variable on Mac/Linux:  
+`SPRING_APPLICATION_JSON='{"packman.hub.url":"your hub url","packman.hub.username":"your username","packman.hub.password":"your password"}'`
 
 ## Supported Package Managers
 * Maven
