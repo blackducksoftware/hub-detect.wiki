@@ -10,7 +10,7 @@ _Note_: To use snapshot, set environment: PACKMAN_USE_SNAPSHOT=1
 
 **Requirements:**
 - Java.
-- Black Duck Hub. PackMan must know how to connect to the Hub, there are two possible ways to provide that information.
+- Black Duck Hub. Detect must know how to connect to the Hub, there are two possible ways to provide that information.
 - Build.  Source of project must be buildable.
 
 ### Providing Hub Credentials:  
