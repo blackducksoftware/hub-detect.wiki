@@ -4,6 +4,11 @@
 
 `bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh)`
 
+### Help
+
+`bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) -h`
+
+
 _Note:_ On Jenkins, if using shell script add: #!/bin/bash
 
 _Note_: To use snapshot, set environment: DETECT_USE_SNAPSHOT=1
