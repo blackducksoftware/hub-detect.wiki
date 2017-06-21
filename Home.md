@@ -38,7 +38,8 @@ Providing an environment variable on Mac/Linux:
 * PIP
 * Cocoapods
 * Rubygems
-* GoLang
+* GoLang (Experimental)
+* NPM
 
 For extra details about Spring's configuration:
 https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html
