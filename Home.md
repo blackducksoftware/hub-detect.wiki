@@ -16,6 +16,8 @@ _Note_: To use snapshot, set environment: DETECT_USE_SNAPSHOT=1
 _Note_: To provide properties with spaces in their values, use:  
 `--detect.property.name=\"property value\"`
 
+_Note_: As an alternative to the above, you can download [hub-detect-run.sh](files/hub-detect-run.sh "hub detect run script") and run that script as you would the above bash command.
+
 **Requirements:**
 - Java.
 - Black Duck Hub. Detect must know how to connect to the Hub, there are two possible ways to provide that information.
