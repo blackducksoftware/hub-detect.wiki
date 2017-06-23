@@ -13,7 +13,7 @@ _Note:_ On Jenkins, if using shell script add: #!/bin/bash
 
 _Note_: To use snapshot, set environment: DETECT_USE_SNAPSHOT=1
 
-_Note_: To provide properties with spaces in their values, use: "--detect.property.name=\"property value\""
+_Note_: To provide properties with spaces in their values, use: `"--detect.property.name=\"property value\""`
 
 **Requirements:**
 - Java.
