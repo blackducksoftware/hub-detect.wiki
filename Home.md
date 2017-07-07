@@ -1,5 +1,7 @@
 ## Using Hub-Detect
 
+**NOTE:  As of 0.0.6 the property names have changed, please see below for new names.**
+
 ### Run: 
 
 `bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh)`
