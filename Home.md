@@ -43,7 +43,7 @@ Providing an environment variable on Mac/Linux:
 * PIP
 * Cocoapods
 * Rubygems
-* GoLang (Experimental)
+* GoLang (GoDeps, Deps, Vendor)
 * Packagist
 * NPM
 
