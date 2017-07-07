@@ -32,10 +32,10 @@ Config file:
 OR 
 
 Providing an environment variable on Windows/Jenkins:  
-`SPRING_APPLICATION_JSON={"detect.hub.url":"your hub url","detect.hub.username":"your username","detect.hub.password":"your password"}`
+`SPRING_APPLICATION_JSON={"blackduck.hub.url":"your hub url","blackduck.hub.username":"your username","blackduck.hub.password":"your password"}`
 
 Providing an environment variable on Mac/Linux:  
-`SPRING_APPLICATION_JSON='{"detect.hub.url":"your hub url","detect.hub.username":"your username","detect.hub.password":"your password"}'`
+`SPRING_APPLICATION_JSON='{"blackduck.hub.url":"your hub url","blackduck.hub.username":"your username","blackduck.hub.password":"your password"}'`
 
 ## Supported Package Managers
 * Maven
@@ -44,6 +44,7 @@ Providing an environment variable on Mac/Linux:
 * Cocoapods
 * Rubygems
 * GoLang (Experimental)
+* Packagist
 * NPM
 
 For extra details about Spring's configuration:
