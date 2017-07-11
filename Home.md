@@ -46,8 +46,9 @@ Providing an environment variable on Mac/Linux:
 * Cocoapods
 * Rubygems
 * GoLang (GoDeps, Deps, Vendor)
-* Packagist
+* Packagist / PEAR
 * NPM
+* CPAN (Requires cpanm/MAKE)
 
 For extra details about Spring's configuration:
 https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html
