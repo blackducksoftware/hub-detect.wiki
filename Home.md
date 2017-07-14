@@ -30,18 +30,24 @@ _Note_: As an alternative to the above, you can download [hub-detect-run.sh](fil
 - Build.  Source of project must be buildable.
 
 ### Providing Hub Credentials:  
+Three ways to potentially provide information:  Command line arguments, Environment Variables or Configuration file
 
-Config file:
+Command line arguments:
 
-`bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --spring.config.location=[location of file]`
+`bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --blackduck.hub.url=http://myhub.url --blackduck.hub.username=myuser --blackduck.hub.password=mypass`
 
-OR 
+
+Environment Variable: 
 
 Providing an environment variable on Windows/Jenkins:  
 `SPRING_APPLICATION_JSON={"blackduck.hub.url":"your hub url","blackduck.hub.username":"your username","blackduck.hub.password":"your password"}`
 
 Providing an environment variable on Mac/Linux:  
 `SPRING_APPLICATION_JSON='{"blackduck.hub.url":"your hub url","blackduck.hub.username":"your username","blackduck.hub.password":"your password"}'`
+
+Config file:
+
+`bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --spring.config.location=[location of file]`
 
 ## Supported Package Managers
 * Maven
