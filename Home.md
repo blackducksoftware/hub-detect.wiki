@@ -3,6 +3,9 @@
 Requirements:
 - Access to the Internet (certain package managers need libraries)
 - 8GB in memory
+- Java.
+- Build.  Source of project must be buildable.
+- Black Duck Hub. Please see below how to provide connection information.
 
 **NOTE:  As of 0.0.6 the property names have changed, please see below for new names.**
 
@@ -23,11 +26,6 @@ _Note_: To provide properties with spaces in their values, use:
 `--detect.property.name=\"property value\"`
 
 _Note_: As an alternative to the above, you can download [hub-detect-run.sh](files/hub-detect-run.sh "hub detect run script") and run that script as you would the above bash command.
-
-**Requirements:**
-- Java.
-- Black Duck Hub. Detect must know how to connect to the Hub, there are two possible ways to provide that information.
-- Build.  Source of project must be buildable.
 
 ### Providing Hub Credentials:  
 Three ways to potentially provide information:  Command line arguments OR Environment Variables OR Configuration file
