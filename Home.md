@@ -37,7 +37,7 @@ Three ways to potentially provide information:  Command line arguments OR Enviro
 `bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --blackduck.hub.url=http://myhub.url --blackduck.hub.username=myuser --blackduck.hub.password=mypass`
 
 
-**Environment Variable: **
+**Environment Variable:**
 
 Providing an environment variable on Windows/Jenkins:  
 `SPRING_APPLICATION_JSON={"blackduck.hub.url":"your hub url","blackduck.hub.username":"your username","blackduck.hub.password":"your password"}`
