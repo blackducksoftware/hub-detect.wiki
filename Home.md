@@ -1,5 +1,9 @@
 ## Using Hub-Detect
 
+Requirements:
+- Access to the Internet (certain package managers need libraries)
+- 8GB in memory
+
 **NOTE:  As of 0.0.6 the property names have changed, please see below for new names.**
 
 ### Run: 
