@@ -9,7 +9,10 @@
 
 `bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) -h`
 
+### SNAPSHOTs
 
+To use the latest snapshot, set the following environment variable
+`DETECT_USE_SNAPSHOT=1`
 
 
 For extra details about Spring's configuration:
