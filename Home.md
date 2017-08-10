@@ -15,6 +15,11 @@ To use the latest snapshot, set the following environment variable
 
 `DETECT_USE_SNAPSHOT=1`
 
+### Direct jar download
+
+Grab the jars from here
+https://github.com/blackducksoftware/hub-detect/tree/gh-pages
+
 ### Spring
 
 For extra details about Spring's configuration:
