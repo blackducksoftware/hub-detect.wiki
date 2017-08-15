@@ -9,6 +9,13 @@
 
 `bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) -h`
 
+### Using Spaces
+Because of the way bash is executed, spaces need to be escaped.
+For example: 
+
+`bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --detect.project.name=\"Project Test\"`
+
+
 ### SNAPSHOTS
 
 To use the latest snapshot, set the following environment variable
