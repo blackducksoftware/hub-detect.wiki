@@ -29,6 +29,7 @@ https://github.com/blackducksoftware/hub-detect/tree/gh-pages
 
 ### Using gradle inspector locally
 Please download the gradle-inspector and its transitives:  https://github.com/blackducksoftware/hub-detect/tree/gh-pages
+
 Then use the following property: detect.gradle.inspector.air.gap.path=<path/to/folder/with/jars>
 
 ### Spring
