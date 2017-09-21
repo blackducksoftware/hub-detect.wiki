@@ -27,7 +27,7 @@ To use the latest snapshot, set the following environment variable
 Grab the jars from here
 https://github.com/blackducksoftware/hub-detect/tree/gh-pages
 
-### Using gradle inspector locally
+### Using gradle inspector locally (airgap)
 Please download the gradle-inspector and its transitives:  https://github.com/blackducksoftware/hub-detect/tree/gh-pages
 
 Unzip the zip into a location of your choice.
