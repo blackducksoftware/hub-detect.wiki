@@ -24,8 +24,8 @@ To use the latest snapshot, set the following environment variable
 
 ### Direct jar download
 
-Grab the jars from here
-https://github.com/blackducksoftware/hub-detect/tree/gh-pages
+Grab the jars from our public AF:
+http://test-repo.blackducksoftware.com/artifactory/webapp/#/artifacts/browse/tree/General/bds-integrations-release/com/blackducksoftware/integration/hub-detect
 
 ### Using gradle inspector locally (airgap)
 Please download the gradle-inspector and its transitives:  https://github.com/blackducksoftware/hub-detect/tree/gh-pages
