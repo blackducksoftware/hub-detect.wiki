@@ -1,4 +1,11 @@
 # Dev Notes
+
+## Building Hub-Detect for Eclipse
+
+Please run the following command before working in Eclipse after checking out the source:
+'gradlew cleanEclipse eclipse
+
+
 ## Using Hub-Detect
 
 ### Run: 
