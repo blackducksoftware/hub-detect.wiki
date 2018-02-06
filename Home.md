@@ -1,12 +1,3 @@
-# Dev Notes
-
-## Building Hub-Detect for Eclipse
-
-Please run the following command before working in Eclipse after checking out the source:
-
-`gradlew cleanEclipse eclipse`
-
-
 ## Using Hub-Detect
 
 ### Run: 
@@ -46,3 +37,11 @@ Then use the following property: detect.gradle.inspector.air.gap.path=<path/to/f
 
 For extra details about Spring's configuration:
 https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html
+
+# Dev Notes
+
+## Building Hub-Detect for Eclipse
+
+Please run the following command before working in Eclipse after checking out the source:
+
+`gradlew cleanEclipse eclipse`
