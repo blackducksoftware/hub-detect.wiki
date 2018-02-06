@@ -14,8 +14,7 @@ For example:
 
 `bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --detect.project.name=\"Project Test\"`
 
-
-### SNAPSHOTS
+### Using Snapshots
 
 To use the latest snapshot, set the following environment variable
 
@@ -37,6 +36,7 @@ Then use the following property: detect.gradle.inspector.air.gap.path=<path/to/f
 
 For extra details about Spring's configuration:
 https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html
+
 
 # Dev Notes
 
