@@ -2,11 +2,11 @@
 
 ### Run: 
 
-`bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh)`
+    bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh)
 
 ### Help
 
-`bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) -h`
+    bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) -h
 
 ### In Jenkins
 
@@ -19,13 +19,13 @@ Add a build step for 'Execute shell' with this content:
 Because of the way bash is executed, spaces need to be escaped.
 For example: 
 
-`bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --detect.project.name=\"Project Test\"`
+    bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --detect.project.name=\"Project Test\"
 
 ### Using Snapshots
 
 To use the latest snapshot, set the following environment variable
 
-`DETECT_USE_SNAPSHOT=1`
+    DETECT_USE_SNAPSHOT=1
 
 ### Direct jar download
 
@@ -51,4 +51,4 @@ https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-ext
 
 Please run the following command before working in Eclipse after checking out the source:
 
-`gradlew cleanEclipse eclipse`
+    gradlew cleanEclipse eclipse
