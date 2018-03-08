@@ -12,7 +12,7 @@
 
 Add a build step for 'Execute shell' with this content:
 
-`#!/bin/bash
+`#!/bin/bash\n
 bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh)`
 
 ### Using Spaces
