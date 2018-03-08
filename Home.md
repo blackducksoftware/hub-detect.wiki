@@ -19,7 +19,7 @@ Add a build step for 'Execute shell' with this content:
 Because of the way bash is executed, spaces need to be escaped.
 For example: 
 
-    bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --detect.project.name=\"Project Test\"
+`bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --detect.project.name=\"Project Test\"`
 
 ### Using Snapshots
 
