@@ -8,6 +8,12 @@
 
 `bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) -h`
 
+### In Jenkins
+
+Add a build step for 'Execute shell' with this content:
+`#!/bin/bash
+bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh)`
+
 ### Using Spaces
 Because of the way bash is executed, spaces need to be escaped.
 For example: 
