@@ -39,7 +39,7 @@ And their environment variable alternatives:
     DETECT_DOCKER_PASSTHROUGH_
     DETECT_PHONE_HOME_PASSTHROUGH_
 
-Properties that use these prefixes will be passed to their underlying tools. For example, --detect.docker.passthrough.cleanup.inspector.image=true will pass the property --cleanup.inspector.image through to the docker inspector.
+Properties that use these prefixes will be passed to their underlying tools. For example, `--detect.docker.passthrough.cleanup.inspector.image=true` will pass the property `--cleanup.inspector.image=true` through to the docker inspector.
 
 ### Direct jar download
 
