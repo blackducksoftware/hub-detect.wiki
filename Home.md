@@ -33,7 +33,11 @@ There are currently two supported passthrough property prefixes:
 
     detect.docker.passthrough.
     detect.phone.home.passthrough.
-    (and their environment variable alternatives: DETECT_DOCKER_PASSTHROUGH_ and DETECT_PHONE_HOME_PASSTHROUGH_)
+
+And their environment variable alternatives:
+
+    DETECT_DOCKER_PASSTHROUGH_
+    DETECT_PHONE_HOME_PASSTHROUGH_
 
 Properties that use these prefixes will be passed to their underlying tools. For example, --detect.docker.passthrough.cleanup.inspector.image=true will pass the property --cleanup.inspector.image through to the docker inspector.
 
