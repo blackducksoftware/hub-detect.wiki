@@ -30,6 +30,7 @@ To use the latest snapshot, set the following environment variable
 ### Using pass-through properties
 
 There are currently two supported passthrough regimes:
+
     detect.docker.passthrough. (and its environment variable alternative, DETECT_DOCKER_PASSTHROUGH_)
     detect.phone.home.passthrough. (and its environment variable alternative, DETECT_PHONE_HOME_PASSTHROUGH_)
 
