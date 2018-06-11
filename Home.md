@@ -1,4 +1,4 @@
-## Using Hub-Detect
+## Developer notes only ##
 
 ### Run: 
 
