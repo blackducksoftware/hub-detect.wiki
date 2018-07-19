@@ -7,7 +7,7 @@ Bdio or **B**lack **D**uck **I**nput **O**utput file is the final output of dete
 ### Bom
 A bom or **B**ill **O**f **M**aterials is the primary output of detect. 
 ### Bom Tool
-A bom tool produces one or more code locations. It is usually named for the package manager it supports such as Npm or Cocoapods.
+A bom tool is a flow that produces one or more code locations. It is usually named for the package manager such as Npm or Cocoapods. It determines when it will run and which extractor it will use.
 ### Code Location
 A set of components (or bom) from one source, such as a directory or package manager. A code location consists of an external id and a dependency graph. Code location names must be unique.
 ### Context
@@ -30,6 +30,4 @@ A bom tool is nestable if it may apply in a child folder where a bom tool has al
 A package manager produces one or more code locations and may recommend a single project name and version. 
 ### Searchable
 A bom tool is considered searchable when it knows it should be considered by the bom tool searcher before the directory is even opened. For example, a bom tool that does not nest would not consider itself searchable if it has already applied in a parent directory. 
-### Strategy
-A strategy is a particular flow of a bom tool. Each strategy defines when it can be found (searchable), when it should be invoked (applicable), when all of it's dependencies are met (extractable) and how to extract it's dependencies (an extractor). A bom tool may have multiple strategies.
 
