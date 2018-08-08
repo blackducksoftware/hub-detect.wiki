@@ -4,9 +4,12 @@
 
     bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh)
 
+    powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect"
+
 ### Help
 
     bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) -h
+    powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect" -h
 
 ### In Jenkins
 
@@ -15,11 +18,19 @@ Add a build step of 'Execute shell' with this content:
     #!/bin/bash
     bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh)
 
+Add a build step of 'Execute Windows Command' with this content:
+    powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect"
+
+
 ### Using Spaces
 Because of the way bash is executed, spaces need to be escaped.
 For example: 
 
 `bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --detect.project.name=\"Project Test\"`
+
+Because of the way powershell is executed, use back ticks to escape characters or wrap the option in single quotes.
+    powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect" --some.option=escaped`,comma
+    powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect" '--some.option=escaped space'
 
 ### Using Snapshots
 
