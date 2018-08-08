@@ -19,6 +19,7 @@ Add a build step of 'Execute shell' with this content:
     bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh)
 
 Add a build step of 'Execute Windows Command' with this content:
+
     powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect"
 
 
