@@ -3,7 +3,6 @@
 ### Run: 
 
     bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh)
-
     powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect"
 
 ### Help
