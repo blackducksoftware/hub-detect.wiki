@@ -3,7 +3,7 @@
 By default the detect scripts download a detect jar from Artifactory. If instead you have already downloaded the detect jar but still want to use the shells script set the 'DETECT_JAR_PATH' environment variable to the path of the jar.
 
 powershell 
-> $env:DETECT_JAR_PATH = file-path
+> $env:DETECT_JAR_PATH = "file-path"
 
 bash
 > export DETECT_JAR_PATH="file-path"
@@ -26,5 +26,5 @@ By default, the detect scripts pull the newest version of detect available. If y
 
 > $env:DETECT_USE_SNAPSHOT = 1
 
-> $env:DETECT_LATEST_RELEASE_VERSION = version-desired
+> $env:DETECT_LATEST_RELEASE_VERSION = "version-desired"
 
