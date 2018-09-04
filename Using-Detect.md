@@ -25,5 +25,6 @@ By default, the powershell script checks the system for Java before running. If 
 By default, the detect scripts pull the newest version of detect available. If you wish to use a snapshot build of detect you must set the following variables.
 
 > $env:DETECT_USE_SNAPSHOT = 1
+
 > $env:DETECT_LATEST_RELEASE_VERSION = version-desired
 
