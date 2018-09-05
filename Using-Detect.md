@@ -20,6 +20,20 @@ By default, the powershell script checks the system for Java before running. If 
 
 > $env:DETECT_SKIP_JAVA_TEST = 1
 
+### Using a specific version of Detect instead of latest release.
+
+bash
+
+> export DETECT_LATEST_RELEASE_VERSION = "version-desired"
+
+powershell
+
+> $env:DETECT_LATEST_RELEASE_VERSION = "version-desired"
+
+cmd
+
+> set DETECT_LATEST_RELEASE_VERSION = version-desired
+
 ### Using a snapshot build of Detect instead of release.
 
 By default, the detect scripts pull the newest version of detect available. If you wish to use a snapshot build of detect you must set the following variables.
